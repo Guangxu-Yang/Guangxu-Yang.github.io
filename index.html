@@ -153,6 +153,29 @@
     .paper-authors { font-size: 1rem; color: var(--text-gray); }
     .paper-authors b { color: var(--text-dark); font-weight: 600; }
     .paper-venue { margin-top: 4px; color: var(--text-dark); font-size: 1rem; line-height: 1.45; }
+    .award-badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 5px;
+        margin: 4px 0 0 6px;
+        padding: 0 10px;
+        border: 1px solid var(--usc-gold);
+        border-radius: 999px;
+        background: var(--usc-gold-light);
+        color: var(--usc-cardinal);
+        font-size: 0.9rem;
+        font-style: normal;
+        font-weight: 700;
+        letter-spacing: 0.02em;
+        white-space: nowrap;
+        vertical-align: 1px;
+    }
+    .award-badge span { font-size: 0.85em; line-height: 1; }
+    .award-badge:hover {
+        background: var(--usc-gold);
+        color: #7a0000;
+        text-decoration: none;
+    }
     .paper-links {
         display: flex;
         flex-wrap: wrap;
@@ -269,7 +292,9 @@
                 <div class="paper-main">
                     <h3 class="paper-title"><a href="https://arxiv.org/pdf/2606.04834" target="_blank" rel="noopener noreferrer">Prediction Under Imperfect Compression: A Theory of Approximate MDL</a></h3>
                     <div class="paper-authors">Qian Li, Xinyu Mao, Shang-Hua Teng, <b>Guangxu Yang</b></div>
-                    <div class="paper-venue"><em>The Fortieth Annual Conference on Neural Information Processing Systems (NeurIPS 2026) <a href="https://blog.neurips.cc/2026/12/08/neurips-2026-best-paper-awards/" target="_blank" rel="noopener noreferrer">Best Paper Runner-Up</a> </em></div>
+                    <div class="paper-venue"><em>The Fortieth Annual Conference on Neural Information Processing Systems (NeurIPS 2026)</em>
+                        <a class="award-badge" href="https://blog.neurips.cc/2026/12/08/neurips-2026-best-paper-awards/" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">🏆</span> Best Paper Runner-Up</a>
+                    </div>
                 </div>
                 <div class="paper-links"><a href="https://arxiv.org/pdf/2606.04834" target="_blank" rel="noopener noreferrer">[arXiv]</a></div>
             </article>
