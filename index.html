@@ -10,44 +10,77 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
 <style>
-    :root {
-        /* Original USC palette, retained unchanged. */
-        --usc-cardinal: #990000;
-        --usc-gold: #FFC72C;
-        --usc-gold-light: #fff5d6;
-        --text-dark: #111111;
-        --text-gray: #333333;
-        --text-light: #555555;
-        --bg-color: #ffffff;
-    }
+/* Caltech Color Palette */
+:root {
+    --caltech-orange: #FF6C0C;
+    --caltech-orange-text: #D14900;
+    --orange-deep: #9E3800;
+    --orange-tint: #FFF2E9;
+    --caltech-gray: #76777B;
+    --caltech-gray-light: #C8C8C8;
 
-    * { box-sizing: border-box; }
-    [hidden] { display: none !important; }
-    html { -webkit-text-size-adjust: 100%; }
-    body {
-        margin: 0;
-        padding: 38px 24px 48px;
-        border-top: 6px solid var(--usc-cardinal);
-        background: var(--bg-color);
-        color: var(--text-gray);
-        font-family: 'Crimson Text', 'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, serif;
-        font-size: 18px;
-        line-height: 1.6;
-        -webkit-font-smoothing: antialiased;
-        -moz-osx-font-smoothing: grayscale;
+    --text-dark: #231F20;
+    --text-gray: #333438;
+    --text-light: #55565A;
+    --bg-color: #FFFFFF;
+
+    /* Override original USC colors */
+    --usc-cardinal: var(--caltech-orange-text);
+    --usc-gold: var(--caltech-orange);
+    --usc-gold-light: var(--orange-tint);
+}
+
+body {
+    border-top-color: var(--caltech-orange);
+}
+
+a:hover {
+    color: var(--orange-deep);
+    text-decoration-color: var(--caltech-orange);
+}
+
+.chinese-name {
+    color: var(--caltech-gray);
+}
+
+.profile-image {
+    border-color: var(--caltech-orange);
+    background: var(--orange-tint);
+    box-shadow: 0 4px 12px rgba(35,31,32,0.08);
+}
+
+.portrait-fallback {
+    color: var(--orange-deep);
+}
+
+.publication-views button + button {
+    border-left-color: var(--caltech-gray-light);
+}
+
+.paper-item {
+    border-bottom-color: #E8E8EA;
+}
+
+.award-badge {
+    background: var(--orange-tint);
+    border-color: var(--caltech-orange);
+    color: var(--orange-deep);
+}
+
+.award-badge:hover {
+    background: var(--caltech-orange);
+    color: #000000;
+}
+
+footer {
+    border-top-color: var(--caltech-gray-light);
+}
+
+@media (max-width: 600px) {
+    .chinese-name {
+        color: var(--text-light);
     }
-    .container { max-width: 900px; margin: 0 auto; }
-    a {
-        color: var(--usc-cardinal);
-        text-decoration: none;
-        text-underline-offset: 4px;
-    }
-    a:hover { color: #7a0000; text-decoration: underline; text-decoration-color: var(--usc-gold); }
-    a:focus-visible, button:focus-visible {
-        outline: 2px solid var(--usc-cardinal);
-        outline-offset: 5px;
-        border-radius: 2px;
-    }
+}
 
     /* A compact masthead and a photo / biography row follow the reference layout. */
     .profile-header {
