@@ -41,7 +41,7 @@
         text-decoration: none;
         text-underline-offset: 4px;
     }
-    :where(.contact-links, .intro-copy, footer) a {
+    :where(.contact-links, .intro-copy, .paper-authors) a {
         text-decoration: underline;
         text-decoration-color: var(--accent-line);
         text-decoration-thickness: 1px;
@@ -165,6 +165,7 @@
     .paper-title { margin: 0 0 5px; font-size: 1.15rem; font-weight: 600; line-height: 1.4; }
     .paper-title a { color: var(--text-dark); }
     .paper-authors { font-size: 1rem; color: var(--text-light); }
+    :where(.paper-authors) a { color: inherit; }
     .paper-authors b { color: var(--text-dark); font-weight: 600; }
     .paper-venue { margin-top: 4px; color: var(--text-gray); font-size: 1rem; line-height: 1.45; }
     .paper-venue strong { font-weight: 600; }
@@ -233,9 +234,7 @@
     .professional-service { margin-top: 42px; }
     .professional-service h2 { padding-bottom: 12px; border-bottom: 1px solid var(--rule); margin-bottom: 18px; }
     .service-item { font-size: 1.05rem; }
-    .service-item b, footer b { color: var(--text-dark); font-weight: 600; }
-    footer { margin-top: 44px; padding-top: 18px; border-top: 1px solid var(--rule); font-size: 0.95rem; color: var(--text-light); }
-    footer p { margin: 0; }
+    .service-item b { color: var(--text-dark); font-weight: 600; }
     .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
 
     @media (max-width: 820px) {
@@ -303,7 +302,7 @@
             <article class="paper-item" data-topic="ai-interpretability" data-selected="true" id="paper-4">
                 <div class="paper-main">
                     <h3 class="paper-title"><a href="https://arxiv.org/pdf/2606.04834" target="_blank" rel="noopener noreferrer">Prediction Under Imperfect Compression: A Theory of Approximate MDL</a></h3>
-                    <div class="paper-authors">Qian Li, Xinyu Mao, Shang-Hua Teng, <b>Guangxu Yang</b></div>
+                    <div class="paper-authors"><a href="https://sites.google.com/view/liqiansea" target="_blank" rel="noopener noreferrer">Qian Li</a>, <a href="https://sparkmxy.github.io/" target="_blank" rel="noopener noreferrer">Xinyu Mao</a>, <a href="https://viterbi-web.usc.edu/~shanghua/" target="_blank" rel="noopener noreferrer">Shang-Hua Teng</a>, <b>Guangxu Yang</b></div>
                     <div class="paper-venue"><strong>NeurIPS 2026</strong>
                         <a class="award-badge" href="https://blog.neurips.cc/2026/12/08/neurips-2026-best-paper-awards/" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">🏆</span> Best Paper Runner-Up</a>
                     </div>
@@ -315,7 +314,7 @@
             <article class="paper-item" data-topic="quantum-advantages" data-selected="false" id="paper-2">
                 <div class="paper-main">
                     <h3 class="paper-title"><a href="https://arxiv.org/abs/2609.40273" target="_blank" rel="noopener noreferrer">Exponential Quantum Advantage in Numbers-on-Forehead Communication</a></h3>
-                    <div class="paper-authors">Haoyu Wang, Pei Wu, <b>Guangxu Yang</b></div>
+                    <div class="paper-authors"><a href="https://27oexpert.github.io/" target="_blank" rel="noopener noreferrer">Haoyu Wang</a>, <a href="https://pwu.netlify.app/" target="_blank" rel="noopener noreferrer">Pei Wu</a>, <b>Guangxu Yang</b></div>
                     <div class="paper-venue"><em>Preprint, 2026</em></div>
                 </div>
                 <div class="paper-links"><a href="https://arxiv.org/abs/2609.40273" target="_blank" rel="noopener noreferrer">[arXiv]</a> <a href="nof-slides.html" target="_blank" rel="noopener noreferrer">[Slides]</a></div>
@@ -323,7 +322,7 @@
             <article class="paper-item" data-topic="quantum-advantages" data-selected="true" id="paper-3">
                 <div class="paper-main">
                     <h3 class="paper-title"><a href="https://arxiv.org/abs/2606.05366" target="_blank" rel="noopener noreferrer">Exponential Quantum Space Advantage for Approximating Max-kSAT in the Streaming Setting</a></h3>
-                    <div class="paper-authors">Haoyu Wang, <b>Guangxu Yang</b></div>
+                    <div class="paper-authors"><a href="https://27oexpert.github.io/" target="_blank" rel="noopener noreferrer">Haoyu Wang</a>, <b>Guangxu Yang</b></div>
                     <div class="paper-venue"><em>Preprint, 2026</em></div>
                     <p class="paper-summary">Our one-pass quantum algorithm achieves a 0.7426 approximation using polylogarithmic space, while classical streaming algorithms need Ω(√n) space to match it.</p>
                 </div>
@@ -333,7 +332,7 @@
              <article class="paper-item" data-topic="quantum-advantages" data-selected="true" id="paper-1">
                 <div class="paper-main">
                     <h3 class="paper-title"><a href="https://arxiv.org/abs/2610.01902" target="_blank" rel="noopener noreferrer">Exponential Quantum Advantages for Decoded Quantum Interferometry in the Streaming Setting</a></h3>
-                    <div class="paper-authors">Kewen Wu, <b>Guangxu Yang</b></div>
+                    <div class="paper-authors"><a href="https://shlw.github.io/" target="_blank" rel="noopener noreferrer">Kewen Wu</a>, <b>Guangxu Yang</b></div>
                     <div class="paper-venue"><strong>QIP 2027</strong> · Contributed Talk</div>
                     <p class="paper-summary">For Hermite OPI, our one-pass quantum algorithm achieves a 93% approximation, with an exponential speedup over known classical algorithms in one regime and a provable exponential space advantage in another.</p>
                 </div>
@@ -343,7 +342,7 @@
             <article class="paper-item" data-topic="communication-lower-bounds" data-selected="false" id="paper-5">
                 <div class="paper-main">
                     <h3 class="paper-title"><a href="https://arxiv.org/abs/2607.08517" target="_blank" rel="noopener noreferrer">Quantum Communication Lower Bounds for Search Problems via Matrix Discrepancy</a></h3>
-                    <div class="paper-authors">Minbo Gao, Chenghua Liu, <b>Guangxu Yang</b>, Tianyi Zhang</div>
+                    <div class="paper-authors"><a href="https://minbogaothu.github.io/" target="_blank" rel="noopener noreferrer">Minbo Gao</a>, <a href="https://liuchliuch.github.io/" target="_blank" rel="noopener noreferrer">Chenghua Liu</a>, <b>Guangxu Yang</b>, <a href="https://cs.nju.edu.cn/zhangty/" target="_blank" rel="noopener noreferrer">Tianyi Zhang</a></div>
                     <div class="paper-venue"><strong>SODA 2027</strong></div>
                 </div>
                 <div class="paper-links"><a href="https://arxiv.org/abs/2607.08517" target="_blank" rel="noopener noreferrer">[arXiv]</a></div>
@@ -352,7 +351,7 @@
             <article class="paper-item" data-topic="quantum-advantages" data-selected="true" id="paper-6">
                 <div class="paper-main">
                     <h3 class="paper-title"><a href="https://arxiv.org/abs/2603.22795" target="_blank" rel="noopener noreferrer">Exponential Separation of Quantum and Classical One-Way Numbers-on-Forehead Communication</a></h3>
-                    <div class="paper-authors"><b>Guangxu Yang</b>, Jiapeng Zhang</div>
+                    <div class="paper-authors"><b>Guangxu Yang</b>, <a href="https://sites.google.com/site/jiapeng0708/home" target="_blank" rel="noopener noreferrer">Jiapeng Zhang</a></div>
                     <div class="paper-venue"><strong>FOCS 2026</strong></div>
                     <p class="paper-summary">We resolve an open question posed by Gavinsky and Pudlák in 2008 by proving an exponential quantum advantage in one-way number-on-forehead communication.</p>
                 </div>
@@ -361,7 +360,7 @@
             <article class="paper-item" data-topic="communication-lower-bounds" data-selected="false" id="paper-7">
                 <div class="paper-main">
                     <h3 class="paper-title"><a href="https://arxiv.org/abs/2511.17227" target="_blank" rel="noopener noreferrer">A Lifting Theorem for Hybrid Classical-Quantum Communication Complexity</a></h3>
-                    <div class="paper-authors">Xudong Wu, <b>Guangxu Yang</b>, Penghui Yao</div>
+                    <div class="paper-authors"><a href="https://ppwetcc.github.io/homepage/" target="_blank" rel="noopener noreferrer">Xudong Wu</a>, <b>Guangxu Yang</b>, <a href="https://penghuiyao.info/" target="_blank" rel="noopener noreferrer">Penghui Yao</a></div>
                     <div class="paper-venue"><strong>ICALP 2026</strong></div>
                 </div>
                 <div class="paper-links"><a href="https://arxiv.org/abs/2511.17227" target="_blank" rel="noopener noreferrer">[arXiv]</a></div>
@@ -369,7 +368,7 @@
             <article class="paper-item" data-topic="communication-lower-bounds" data-selected="false" id="paper-12">
                 <div class="paper-main">
                     <h3 class="paper-title"><a href="https://arxiv.org/abs/2506.12420" target="_blank" rel="noopener noreferrer">Deterministic Lifting Theorems for One-Way Number-on-Forehead Communication</a></h3>
-                    <div class="paper-authors"><b>Guangxu Yang</b>, Jiapeng Zhang</div>
+                    <div class="paper-authors"><b>Guangxu Yang</b>, <a href="https://sites.google.com/site/jiapeng0708/home" target="_blank" rel="noopener noreferrer">Jiapeng Zhang</a></div>
                     <div class="paper-venue"><em>Preprint, 2025</em></div>
                 </div>
                 <div class="paper-links"><a href="https://arxiv.org/abs/2506.12420" target="_blank" rel="noopener noreferrer">[arXiv]</a></div>
@@ -377,7 +376,7 @@
             <article class="paper-item" data-topic="communication-lower-bounds" data-selected="false" id="paper-8">
                 <div class="paper-main">
                     <h3 class="paper-title"><a href="https://eccc.weizmann.ac.il/report/2023/164/" target="_blank" rel="noopener noreferrer">A Min-Entropy Approach to Multi-Party Communication Lower Bounds</a></h3>
-                    <div class="paper-authors">Mi-Ying Huang, Xinyu Mao, Shuo Wang, <b>Guangxu Yang</b>, and Jiapeng Zhang</div>
+                    <div class="paper-authors"><a href="https://sites.google.com/view/miyinghuang" target="_blank" rel="noopener noreferrer">Mi-Ying Huang</a>, <a href="https://sparkmxy.github.io/" target="_blank" rel="noopener noreferrer">Xinyu Mao</a>, <a href="https://sites.google.com/view/shuowang2002" target="_blank" rel="noopener noreferrer">Shuo Wang</a>, <b>Guangxu Yang</b>, and <a href="https://sites.google.com/site/jiapeng0708/home" target="_blank" rel="noopener noreferrer">Jiapeng Zhang</a></div>
                     <div class="paper-venue"><strong>CCC 2025</strong></div>
                 </div>
                 <div class="paper-links"><a href="https://eccc.weizmann.ac.il/report/2023/164/" target="_blank" rel="noopener noreferrer">[ECCC]</a></div>
@@ -385,7 +384,7 @@
             <article class="paper-item" data-topic="communication-lower-bounds" data-selected="false" id="paper-9">
                 <div class="paper-main">
                     <h3 class="paper-title"><a href="https://arxiv.org/abs/2411.10996" target="_blank" rel="noopener noreferrer">Gadgetless Lifting Beats Round Elimination: Improved Lower Bounds for Pointer Chasing</a></h3>
-                    <div class="paper-authors">Xinyu Mao, <b>Guangxu Yang</b>, Jiapeng Zhang</div>
+                    <div class="paper-authors"><a href="https://sparkmxy.github.io/" target="_blank" rel="noopener noreferrer">Xinyu Mao</a>, <b>Guangxu Yang</b>, <a href="https://sites.google.com/site/jiapeng0708/home" target="_blank" rel="noopener noreferrer">Jiapeng Zhang</a></div>
                     <div class="paper-venue"><strong>ITCS 2025</strong></div>
                 </div>
                 <div class="paper-links"><a href="https://arxiv.org/abs/2411.10996" target="_blank" rel="noopener noreferrer">[arXiv]</a> <a href="Pointer Chasing.pdf" target="_blank" rel="noopener noreferrer">[Slides]</a> </div>
@@ -393,7 +392,7 @@
             <article class="paper-item" data-topic="communication-lower-bounds" data-selected="true" id="paper-10">
                 <div class="paper-main">
                     <h3 class="paper-title"><a href="https://eccc.weizmann.ac.il/report/2023/159/" target="_blank" rel="noopener noreferrer">Communication Lower Bounds for Collision Problems via Density Increment Arguments</a></h3>
-                    <div class="paper-authors"><b>Guangxu Yang</b>, Jiapeng Zhang</div>
+                    <div class="paper-authors"><b>Guangxu Yang</b>, <a href="https://sites.google.com/site/jiapeng0708/home" target="_blank" rel="noopener noreferrer">Jiapeng Zhang</a></div>
                     <div class="paper-venue"><strong>STOC 2024</strong></div>
                     <p class="paper-summary">We introduce an early form of gadgetless lifting, a new method for proving communication lower bounds with wide applications.</p>
                 </div>
@@ -402,7 +401,7 @@
             <article class="paper-item" data-topic="communication-lower-bounds" data-selected="false" id="paper-11">
                 <div class="paper-main">
                     <h3 class="paper-title"><a href="https://eprint.iacr.org/2023/1349" target="_blank" rel="noopener noreferrer">Communication Lower Bounds of Key-Agreement Protocols via Density Increment Arguments</a></h3>
-                    <div class="paper-authors">Mi-Ying Huang, Xinyu Mao, <b>Guangxu Yang</b>, and Jiapeng Zhang</div>
+                    <div class="paper-authors"><a href="https://sites.google.com/view/miyinghuang" target="_blank" rel="noopener noreferrer">Mi-Ying Huang</a>, <a href="https://sparkmxy.github.io/" target="_blank" rel="noopener noreferrer">Xinyu Mao</a>, <b>Guangxu Yang</b>, and <a href="https://sites.google.com/site/jiapeng0708/home" target="_blank" rel="noopener noreferrer">Jiapeng Zhang</a></div>
                     <div class="paper-venue"><strong>TCC 2023</strong></div>
                 </div>
                 <div class="paper-links"> <a href="https://eprint.iacr.org/2023/1349" target="_blank" rel="noopener noreferrer">[ePrint]</a>  <a href="CC of Key Agreement.pdf" target="_blank" rel="noopener noreferrer">[Slides]</a> </div>
@@ -420,10 +419,6 @@
         </div>
     </section>
     </main>
-
-    <footer>
-        <p><b>Acknowledgments:</b> I am deeply grateful to my wonderful collaborators <a href="https://minbogaothu.github.io/" target="_blank" rel="noopener noreferrer">Minbo Gao</a>, <a href="https://sites.google.com/view/miyinghuang" target="_blank" rel="noopener noreferrer">Miryam Huang</a>, <a href="https://sites.google.com/view/liqiansea" target="_blank" rel="noopener noreferrer">Qian Li</a>, <a href="https://liuchliuch.github.io/" target="_blank" rel="noopener noreferrer" >Chenghua Liu</a>, <a href="https://sparkmxy.github.io/" target="_blank" rel="noopener noreferrer">Xinyu Mao</a>, <a href="https://viterbi-web.usc.edu/~shanghua/" target="_blank" rel="noopener noreferrer">Shang-Hua Teng</a>, <a href="https://27oexpert.github.io/" target="_blank" rel="noopener noreferrer">Haoyu Wang</a>, <a href="https://sites.google.com/view/shuowang2002" target="_blank" rel="noopener noreferrer">Shuo Wang</a>,  <a href="https://shlw.github.io/" target="_blank" rel="noopener noreferrer">Kewen Wu</a>, <a href="https://pwu.netlify.app/" target="_blank" rel="noopener noreferrer">Pei Wu</a>, <a href="https://ppwetcc.github.io/homepage/" target="_blank" rel="noopener noreferrer">Xudong Wu</a>, <a href="https://penghuiyao.info/" target="_blank" rel="noopener noreferrer">Penghui Yao</a>, <a href="https://sites.google.com/site/jiapeng0708/home" target="_blank" rel="noopener noreferrer">Jiapeng Zhang</a>, and <a href="https://cs.nju.edu.cn/zhangty/" target="_blank" rel="noopener noreferrer">Tianyi Zhang</a> for their invaluable insights and partnership in these research projects.</p>
-    </footer>
 </div>
 
 <script>
