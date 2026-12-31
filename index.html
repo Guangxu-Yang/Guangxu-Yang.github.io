@@ -3,9 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Guangxu Yang.">
+<meta name="description" content="Guangxu Yang, incoming CMI Postdoctoral Scholar at Caltech. Research in quantum algorithms, communication complexity, and AI.">
 <meta name="theme-color" content="#ffffff">
-<title>Guangxu Yang | USC</title>
+<title>Guangxu Yang</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
@@ -81,7 +81,15 @@
         margin-left: 8px;
         white-space: nowrap;
     }
-    .contact-links { display: flex; flex-wrap: wrap; gap: 4px 18px; font-size: 1rem; }
+    .appointment {
+        margin: 5px 0 0;
+        color: var(--text-light);
+        font-size: 1.1rem;
+        line-height: 1.35;
+        font-style: italic;
+    }
+    .contact-links { display: flex; align-items: baseline; gap: 10px; font-size: 1.05rem; }
+    .contact-links span { color: var(--text-light); }
     .contact-links a { white-space: nowrap; }
     .intro {
         display: grid;
@@ -159,6 +167,15 @@
     .paper-authors { font-size: 1rem; color: var(--text-light); }
     .paper-authors b { color: var(--text-dark); font-weight: 600; }
     .paper-venue { margin-top: 4px; color: var(--text-gray); font-size: 1rem; line-height: 1.45; }
+    .paper-venue strong { font-weight: 600; }
+    .paper-summary {
+        margin: 7px 0 0;
+        color: var(--text-light);
+        font-size: 1.02rem;
+        font-style: italic;
+        line-height: 1.45;
+    }
+    .topic-group .paper-summary { display: none; }
     .award-badge {
         display: inline-flex;
         align-items: center;
@@ -207,15 +224,12 @@
     }
     .topic-group .paper-item:first-of-type { padding-top: 16px; }
     .author-note {
-        margin: 14px 0 0;
-        padding: 9px 14px;
-        border-left: 2px solid var(--accent-line);
-        background: var(--tint);
+        margin: 12px 0 0;
         color: var(--text-light);
-        font-size: 1rem;
+        font-size: 0.95rem;
+        font-style: italic;
         line-height: 1.45;
     }
-    .author-note strong { font-weight: 600; }
     .professional-service { margin-top: 42px; }
     .professional-service h2 { padding-bottom: 12px; border-bottom: 1px solid var(--rule); margin-bottom: 18px; }
     .service-item { font-size: 1.05rem; }
@@ -234,6 +248,7 @@
         .chinese-name { font-size: 1.35rem; }
         .intro { grid-template-columns: minmax(0, 1fr); gap: 22px; margin: 26px 0 32px; }
         .profile-image { width: 128px; height: 128px; }
+        .publication-views button + button { margin-left: 10px; padding-left: 10px; }
         .paper-item { grid-template-columns: minmax(0, 1fr); gap: 6px; padding: 18px 0; }
         .paper-links { justify-content: flex-start; padding: 0; }
         .paper-notes { grid-column: 1; gap: 4px 12px; }
@@ -245,10 +260,16 @@
 <body>
 <div class="container">
     <header class="profile-header">
-        <h1>Guangxu Yang <span class="chinese-name" lang="zh">杨广绪</span></h1>
+        <div>
+            <h1>Guangxu Yang <span class="chinese-name" lang="zh">杨广绪</span></h1>
+            <p class="appointment">Incoming CMI Postdoctoral Scholar, Caltech</p>
+        </div>
         <nav class="contact-links" aria-label="Contact links">
-            <a href="mailto:yanggx187@gmail.com">yanggx187@gmail.com</a>
-            <a href="CV_Guangxu_Yang.pdf" target="_blank" rel="noopener noreferrer">Curriculum Vitae</a>
+            <a href="mailto:yanggx187@gmail.com" title="yanggx187@gmail.com">Email</a>
+            <span aria-hidden="true">·</span>
+            <a href="CV_Guangxu_Yang.pdf" target="_blank" rel="noopener noreferrer">CV</a>
+            <span aria-hidden="true">·</span>
+            <a href="https://scholar.google.com/citations?user=W_XuMDkAAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar</a>
         </nav>
     </header>
     <main>
@@ -258,8 +279,10 @@
             <img src="GuangxuYang.jpg" alt="Guangxu Yang" width="160" height="160" onerror="this.hidden = true;">
         </figure>
         <div class="intro-copy">
-            <p>My current research interests lie in practical quantum algorithms for distributed and streaming settings. I am also interested in theoretical guarantees for AI capabilities, as well as in designing evaluations to uncover fundamental phenomena in AI systems.</p>
-            <p>I received my Ph.D. in Computer Science from the University of Southern California in 2026 under the supervision of <a href="https://sites.google.com/site/jiapeng0708/home" target="_blank" rel="noopener noreferrer">Prof. Jiapeng Zhang</a>. My early doctoral research focused primarily on communication complexity. This work shaped my enduring interest in understanding what can be computed, learned, and reliably inferred from limited information.</p>
+            <p>My research explores the power and limitations of computation and learning under information constraints.</p>
+            <p>In quantum computing, I am interested in developing practical quantum algorithms for distributed and streaming settings, with a particular focus on quantum advantages in communication and memory efficiency.</p>
+            <p>In AI, I am interested in theoretical guarantees for learning and prediction, as well as in designing evaluations to uncover fundamental phenomena in AI systems.</p>
+            <p>I received my Ph.D. in Computer Science from the University of Southern California in 2026, advised by <a href="https://sites.google.com/site/jiapeng0708/home" target="_blank" rel="noopener noreferrer">Prof. Jiapeng Zhang</a>. My doctoral research focused primarily on communication complexity, which continues to shape my broader research interests.</p>
             <blockquote class="quote-container">
                 <p class="feynman-quote">“What I cannot create, I do not understand.”</p>
                 <p class="quote-author">— Richard Feynman</p>
@@ -271,22 +294,22 @@
         <div class="section-header">
             <h2 id="publications-heading">Publications</h2>
             <div class="publication-views" role="group" aria-label="Publication view" hidden>
-                <button type="button" data-view="selected" aria-pressed="true" aria-controls="publication-list">Selected</button>
-                <button type="button" data-view="topic" aria-pressed="false" aria-controls="publication-list">By topic</button>
+                <button type="button" data-view="selected" aria-pressed="true" aria-controls="publication-list">Selected Papers</button>
+                <button type="button" data-view="topic" aria-pressed="false" aria-controls="publication-list">All Papers by Topic</button>
             </div>
         </div>
-        <p class="author-note"><strong>* Authors are listed in alphabetical order, following the convention in theoretical computer science.</strong></p>
+        <p class="author-note">Authors are listed alphabetically, following the convention in theoretical computer science.</p>
         <p id="publication-status" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></p>
-        <!-- Keep each paper in one place. data-selected controls Selected; data-topic controls By topic.
-             Selected follows document order. By topic includes all papers. -->
+        <!-- Each paper appears once. The selected view follows document order. -->
         <div id="publication-list">
             <article class="paper-item" data-topic="ai-interpretability" data-selected="true" id="paper-4">
                 <div class="paper-main">
                     <h3 class="paper-title"><a href="https://arxiv.org/pdf/2606.04834" target="_blank" rel="noopener noreferrer">Prediction Under Imperfect Compression: A Theory of Approximate MDL</a></h3>
                     <div class="paper-authors">Qian Li, Xinyu Mao, Shang-Hua Teng, <b>Guangxu Yang</b></div>
-                    <div class="paper-venue"><em>The Fortieth Annual Conference on Neural Information Processing Systems (NeurIPS 2026)</em>
+                    <div class="paper-venue"><strong>NeurIPS 2026</strong>
                         <a class="award-badge" href="https://blog.neurips.cc/2026/12/08/neurips-2026-best-paper-awards/" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">🏆</span> Best Paper Runner-Up</a>
                     </div>
+                    <p class="paper-summary">We show that cumulative expected squared prediction error stays finite under a fixed additive approximation to MDL but can diverge under a multiplicative one.</p>
                 </div>
                 <div class="paper-links"><a href="https://arxiv.org/pdf/2606.04834" target="_blank" rel="noopener noreferrer">[arXiv]</a></div>
             </article>
@@ -295,6 +318,7 @@
                 <div class="paper-main">
                     <h3 class="paper-title"><a href="https://arxiv.org/abs/2609.40273" target="_blank" rel="noopener noreferrer">Exponential Quantum Advantage in Numbers-on-Forehead Communication</a></h3>
                     <div class="paper-authors">Haoyu Wang, Pei Wu, <b>Guangxu Yang</b></div>
+                    <div class="paper-venue"><em>Preprint, 2026</em></div>
                 </div>
                 <div class="paper-links"><a href="https://arxiv.org/abs/2609.40273" target="_blank" rel="noopener noreferrer">[arXiv]</a> <a href="nof-slides.html" target="_blank" rel="noopener noreferrer">[Slides]</a></div>
             </article>
@@ -302,6 +326,8 @@
                 <div class="paper-main">
                     <h3 class="paper-title"><a href="https://arxiv.org/abs/2606.05366" target="_blank" rel="noopener noreferrer">Exponential Quantum Space Advantage for Approximating Max-kSAT in the Streaming Setting</a></h3>
                     <div class="paper-authors">Haoyu Wang, <b>Guangxu Yang</b></div>
+                    <div class="paper-venue"><em>Preprint, 2026</em></div>
+                    <p class="paper-summary">Our one-pass quantum algorithm achieves a 0.7426 approximation using polylogarithmic space, while classical streaming algorithms need Ω(√n) space to match it.</p>
                 </div>
                 <div class="paper-links"><a href="https://arxiv.org/abs/2606.05366" target="_blank" rel="noopener noreferrer">[arXiv]</a> <a href="streaming.pdf" target="_blank" rel="noopener noreferrer">[Slides]</a> </div>
             </article>
@@ -310,7 +336,8 @@
                 <div class="paper-main">
                     <h3 class="paper-title"><a href="https://arxiv.org/abs/2610.01902" target="_blank" rel="noopener noreferrer">Exponential Quantum Advantages for Decoded Quantum Interferometry in the Streaming Setting</a></h3>
                     <div class="paper-authors">Kewen Wu, <b>Guangxu Yang</b></div>
-                    <div class="paper-venue"><em>30th Annual Quantum Information Processing Conference (QIP 2027) Contributed Talk</em></div>
+                    <div class="paper-venue"><strong>QIP 2027</strong> · Contributed Talk</div>
+                    <p class="paper-summary">For a variant of optimal polynomial intersection, our one-pass quantum algorithm achieves a 93% approximation in polylogarithmic space, while one-pass classical algorithms need polynomial space even for 76%.</p>
                 </div>
                 <div class="paper-links"><a href="https://arxiv.org/abs/2610.01902" target="_blank" rel="noopener noreferrer">[arXiv]</a></div>
             </article>
@@ -319,7 +346,7 @@
                 <div class="paper-main">
                     <h3 class="paper-title"><a href="https://arxiv.org/abs/2607.08517" target="_blank" rel="noopener noreferrer">Quantum Communication Lower Bounds for Search Problems via Matrix Discrepancy</a></h3>
                     <div class="paper-authors">Minbo Gao, Chenghua Liu, <b>Guangxu Yang</b>, Tianyi Zhang</div>
-                    <div class="paper-venue"><em> 38th ACM-SIAM Symposium on Discrete Algorithms (SODA 2027)</em></div>
+                    <div class="paper-venue"><strong>SODA 2027</strong></div>
                 </div>
                 <div class="paper-links"><a href="https://arxiv.org/abs/2607.08517" target="_blank" rel="noopener noreferrer">[arXiv]</a></div>
             </article>
@@ -328,7 +355,8 @@
                 <div class="paper-main">
                     <h3 class="paper-title"><a href="https://arxiv.org/abs/2603.22795" target="_blank" rel="noopener noreferrer">Exponential Separation of Quantum and Classical One-Way Numbers-on-Forehead Communication</a></h3>
                     <div class="paper-authors"><b>Guangxu Yang</b>, Jiapeng Zhang</div>
-                    <div class="paper-venue"><em>67th Annual Symposium on Foundations of Computer Science (FOCS 2026)</em></div>
+                    <div class="paper-venue"><strong>FOCS 2026</strong></div>
+                    <p class="paper-summary">We resolve a question posed by Gavinsky and Pudlák in 2008 by proving an exponential quantum advantage in one-way number-on-forehead communication.</p>
                 </div>
                 <div class="paper-links"><a href="https://arxiv.org/abs/2603.22795" target="_blank" rel="noopener noreferrer">[arXiv]</a> <a href="FOCS2026.pdf" target="_blank" rel="noopener noreferrer">[Slides]</a></div>
             </article>
@@ -336,15 +364,23 @@
                 <div class="paper-main">
                     <h3 class="paper-title"><a href="https://arxiv.org/abs/2511.17227" target="_blank" rel="noopener noreferrer">A Lifting Theorem for Hybrid Classical-Quantum Communication Complexity</a></h3>
                     <div class="paper-authors">Xudong Wu, <b>Guangxu Yang</b>, Penghui Yao</div>
-                    <div class="paper-venue"><em>The 53rd EATCS International Colloquium on Automata, Languages, and Programming (ICALP 2026)</em></div>
+                    <div class="paper-venue"><strong>ICALP 2026</strong></div>
                 </div>
                 <div class="paper-links"><a href="https://arxiv.org/abs/2511.17227" target="_blank" rel="noopener noreferrer">[arXiv]</a></div>
+            </article>
+            <article class="paper-item" data-topic="communication-lower-bounds" data-selected="false" id="paper-12">
+                <div class="paper-main">
+                    <h3 class="paper-title"><a href="https://arxiv.org/abs/2506.12420" target="_blank" rel="noopener noreferrer">Deterministic Lifting Theorems for One-Way Number-on-Forehead Communication</a></h3>
+                    <div class="paper-authors"><b>Guangxu Yang</b>, Jiapeng Zhang</div>
+                    <div class="paper-venue"><em>Preprint, 2025</em></div>
+                </div>
+                <div class="paper-links"><a href="https://arxiv.org/abs/2506.12420" target="_blank" rel="noopener noreferrer">[arXiv]</a></div>
             </article>
             <article class="paper-item" data-topic="communication-lower-bounds" data-selected="false" id="paper-8">
                 <div class="paper-main">
                     <h3 class="paper-title"><a href="https://eccc.weizmann.ac.il/report/2023/164/" target="_blank" rel="noopener noreferrer">A Min-Entropy Approach to Multi-Party Communication Lower Bounds</a></h3>
                     <div class="paper-authors">Mi-Ying Huang, Xinyu Mao, Shuo Wang, <b>Guangxu Yang</b>, and Jiapeng Zhang</div>
-                    <div class="paper-venue"><em>40th Computational Complexity Conference (CCC 2025)</em></div>
+                    <div class="paper-venue"><strong>CCC 2025</strong></div>
                 </div>
                 <div class="paper-links"><a href="https://eccc.weizmann.ac.il/report/2023/164/" target="_blank" rel="noopener noreferrer">[ECCC]</a></div>
             </article>
@@ -352,7 +388,7 @@
                 <div class="paper-main">
                     <h3 class="paper-title"><a href="https://arxiv.org/abs/2411.10996" target="_blank" rel="noopener noreferrer">Gadgetless Lifting Beats Round Elimination: Improved Lower Bounds for Pointer Chasing</a></h3>
                     <div class="paper-authors">Xinyu Mao, <b>Guangxu Yang</b>, Jiapeng Zhang</div>
-                    <div class="paper-venue"><em>16th Innovations in Theoretical Computer Science (ITCS 2025)</em></div>
+                    <div class="paper-venue"><strong>ITCS 2025</strong></div>
                 </div>
                 <div class="paper-links"><a href="https://arxiv.org/abs/2411.10996" target="_blank" rel="noopener noreferrer">[arXiv]</a> <a href="Pointer Chasing.pdf" target="_blank" rel="noopener noreferrer">[Slides]</a> </div>
             </article>
@@ -360,7 +396,8 @@
                 <div class="paper-main">
                     <h3 class="paper-title"><a href="https://eccc.weizmann.ac.il/report/2023/159/" target="_blank" rel="noopener noreferrer">Communication Lower Bounds for Collision Problems via Density Increment Arguments</a></h3>
                     <div class="paper-authors"><b>Guangxu Yang</b>, Jiapeng Zhang</div>
-                    <div class="paper-venue"><em>56th Annual ACM Symposium on Theory of Computing (STOC 2024)</em></div>
+                    <div class="paper-venue"><strong>STOC 2024</strong></div>
+                    <p class="paper-summary">We prove that a simple sampling protocol for finding collisions between two families of random sets is optimal up to logarithmic factors.</p>
                 </div>
                 <div class="paper-links"><a href="https://eccc.weizmann.ac.il/report/2023/159/" target="_blank" rel="noopener noreferrer">[ECCC]</a> <a href="CC of Collision.pdf" target="_blank" rel="noopener noreferrer">[Slides]</a></div>
             </article>
@@ -368,7 +405,7 @@
                 <div class="paper-main">
                     <h3 class="paper-title"><a href="https://eprint.iacr.org/2023/1349" target="_blank" rel="noopener noreferrer">Communication Lower Bounds of Key-Agreement Protocols via Density Increment Arguments</a></h3>
                     <div class="paper-authors">Mi-Ying Huang, Xinyu Mao, <b>Guangxu Yang</b>, and Jiapeng Zhang</div>
-                    <div class="paper-venue"><em>21st Theory of Cryptography Conference (TCC 2023)</em></div>
+                    <div class="paper-venue"><strong>TCC 2023</strong></div>
                 </div>
                 <div class="paper-links"> <a href="https://eprint.iacr.org/2023/1349" target="_blank" rel="noopener noreferrer">[ePrint]</a>  <a href="CC of Key Agreement.pdf" target="_blank" rel="noopener noreferrer">[Slides]</a> </div>
             </article>
@@ -399,9 +436,9 @@
     const papers = Array.from(list.querySelectorAll('.paper-item'));
     const status = document.getElementById('publication-status');
     const topics = [
-        ['ai-interpretability', 'AI interpretability & AI evaluation'],
-        ['quantum-advantages', 'Quantum algorithms & quantum advantages'],
-         ['communication-lower-bounds', '(Quantum) communication complexity']
+        ['ai-interpretability', 'Foundations of AI and Evaluation'],
+        ['quantum-advantages', 'Quantum Algorithms and Complexity'],
+        ['communication-lower-bounds', 'Communication Complexity']
     ];
 
     function setHeadingLevel(paper, level) {
