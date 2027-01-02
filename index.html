@@ -17,7 +17,9 @@
         --text-light: #626262;
         --rule: #d6d6d6;
         --rule-light: #ebebeb;
-        --accent-line: #b8b8b8;
+        --accent: #285f87;
+        --accent-hover: #174467;
+        --accent-line: #94b4cc;
         --tint: #f7f7f7;
     }
 
@@ -37,7 +39,7 @@
     }
     .container { max-width: 900px; margin: 0 auto; }
     a {
-        color: var(--text-gray);
+        color: var(--accent);
         text-decoration: none;
         text-underline-offset: 4px;
     }
@@ -47,12 +49,12 @@
         text-decoration-thickness: 1px;
     }
     a:hover, .paper-title a:hover {
-        color: #000000;
+        color: var(--accent-hover);
         text-decoration: underline;
         text-decoration-color: currentColor;
     }
     a:focus-visible, button:focus-visible {
-        outline: 2px solid var(--text-dark);
+        outline: 2px solid var(--accent);
         outline-offset: 5px;
         border-radius: 2px;
     }
@@ -83,7 +85,7 @@
     }
     .appointment {
         margin: 5px 0 0;
-        color: var(--text-light);
+        color: #486782;
         font-size: 1.1rem;
         line-height: 1.35;
         font-style: italic;
@@ -144,9 +146,9 @@
         cursor: pointer;
     }
     .publication-views button + button { margin-left: 14px; padding-left: 14px; border-left: 1px solid var(--rule); }
-    .publication-views button:hover { color: var(--text-dark); }
+    .publication-views button:hover { color: var(--accent-hover); }
     .publication-views button[aria-pressed="true"] {
-        color: var(--text-dark);
+        color: var(--accent);
         font-weight: 600;
         text-decoration: underline;
         text-decoration-color: currentColor;
@@ -183,10 +185,10 @@
         gap: 5px;
         margin: 4px 0 0 6px;
         padding: 0 10px;
-        border: 1px solid var(--rule);
+        border: 1px solid #e9cb87;
         border-radius: 999px;
-        background: var(--tint);
-        color: var(--text-gray);
+        background: #fff6df;
+        color: #865209;
         font-size: 0.9rem;
         font-style: normal;
         font-weight: 700;
@@ -194,11 +196,11 @@
         white-space: nowrap;
         vertical-align: 1px;
     }
-    .award-badge span { font-size: 0.85em; line-height: 1; filter: grayscale(100%); }
+    .award-badge span { font-size: 0.85em; line-height: 1; }
     .award-badge:hover {
-        background: var(--rule-light);
-        border-color: var(--accent-line);
-        color: #000000;
+        background: #ffedbf;
+        border-color: #d8ae54;
+        color: #693d04;
         text-decoration: none;
     }
     .paper-links {
